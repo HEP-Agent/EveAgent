@@ -2,7 +2,7 @@
 
 EveAgent is an agentic AI pipeline for [Claude Code](https://claude.com/claude-code) that plans and runs physics analyses on top of [EveNet](https://arxiv.org/abs/2601.17126), a foundation model for collider-physics event data. Eight coordinated subagents take a plain-language physics request through planning, optional Monte Carlo generation (via [MadAgents](https://github.com/MadGraphTeam/MadAgents)), data conversion, fine-tuning, prediction, export, observable computation, and an independent review of the result. No conversion, training or generation job runs before you have approved the plan. When Monte Carlo is generated there are two approvals: the MC plan, then the full plan on the generated samples.
 
-- **EveAgent paper**: *Agentic AI for Automated Foundation Model Analysis in HEP*, arXiv:XXXX.XXXXX
+- **EveAgent paper**: *Agentic AI for Automated Foundation Model Analysis in HEP*, arXiv:2612.19233
 - **EveNet paper**: [Nature Machine Intelligence (2026)](https://doi.org/10.1038/s42256-026-01322-9), [arXiv:2601.17126](https://arxiv.org/abs/2601.17126)
 - **EveNet docs**: https://evenet-hep.github.io/EveNet-Full/
 - **EveNet-Full repo**: https://github.com/EveNet-HEP/EveNet-Full
@@ -263,10 +263,10 @@ LICENSE                            MIT License
 If you use EveAgent in your research, please cite our paper:
 
 ```bibtex
-@article{Huang:2026xxx,
+@article{Huang:2026cnn,
     author = "Huang, Owen and others",
     title = "{Agentic AI for Automated Foundation Model Analysis in HEP}",
-    eprint = "XXXX.XXXXX",
+    eprint = "2612.19233",
     archivePrefix = "arXiv",
     primaryClass = "hep-ex",
     month = "12",
